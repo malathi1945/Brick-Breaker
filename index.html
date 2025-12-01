@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brick Breaker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">⚡ BRICK BREAKER PRO ⚡</h1>
+
+    <div class="game-container">
+        <canvas id="gameCanvas" width="600" height="450"></canvas>
+
+        <div class="controls">
+            <button id="leftBtn">◀</button>
+            <button id="rightBtn">▶</button>
+        </div>
+    </div>
+
+    <!-- GAME POPUP MODAL (NEW!) -->
+    <div id="popupOverlay" class="overlay hidden">
+        <div class="popup">
+            <h2 id="popupMessage">Message</h2>
+            <button id="restartPopupBtn">Restart</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
+
+
